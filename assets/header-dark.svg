@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Sean Kwendo. I build things people use.">
+  <style>
+    .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace; font-size: 15px; letter-spacing: 0.08em; }
+    .head { font-family: Inter, 'Segoe UI Variable Display', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 92px; letter-spacing: -0.035em; }
+  </style>
+  <rect width="1200" height="360" rx="20" fill="#0c0e11"/>
+
+  <text x="64" y="74" class="mono" xml:space="preserve" fill="#5d636b"><tspan fill="#f1f0ea">SEAN KWENDO</tspan>  /  FOUNDER &amp; PRODUCT ENGINEER</text>
+  <text x="1136" y="74" class="mono" fill="#5d636b" text-anchor="end" xml:space="preserve">01.2921° S  36.8219° E</text>
+
+  <text x="60" y="172" class="head" fill="#f1f0ea">I build things</text>
+  <text x="60" y="260" class="head" fill="#f1f0ea">people use<tspan fill="#c6f432">.</tspan></text>
+
+  <rect x="64" y="310" width="10" height="10" fill="#c6f432"/>
+  <text x="86" y="320" class="mono" fill="#8a9098">WEBSITES · PRODUCTS · AI SYSTEMS</text>
+  <text x="1136" y="320" class="mono" fill="#8a9098" text-anchor="end">NAIROBI, KENYA</text>
+</svg>
